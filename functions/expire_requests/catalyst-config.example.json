@@ -1,0 +1,8 @@
+{
+  "deployment": {
+    "name": "expire_requests",
+    "stack": "node24",
+    "type": "job"
+  },
+  "execution": { "main": "index.js" }
+}

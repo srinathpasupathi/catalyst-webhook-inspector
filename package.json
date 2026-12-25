@@ -1,0 +1,13 @@
+{
+  "name": "catalyst-webhook-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/inspector && npm ci --prefix functions/expire_requests",
+    "test": "node --test test/*.test.js",
+    "dev": "node scripts/dev.js",
+    "new-key": "node scripts/new-key.js"
+  }
+}

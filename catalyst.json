@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["inspector", "expire_requests"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

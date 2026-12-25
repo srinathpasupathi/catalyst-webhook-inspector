@@ -1,0 +1,9 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Has your owner key hash in it
+functions/inspector/catalyst-config.json
+functions/expire_requests/catalyst-config.json

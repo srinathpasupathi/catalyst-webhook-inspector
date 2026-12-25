@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "inspector",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "OWNER_KEY_HASH": "replace-with-sha256-of-the-owner-key",
+      "KEEP_HOURS": "24",
+      "EXTRA_HEADERS": ""
+    }
+  },
+  "execution": { "main": "index.js" }
+}
