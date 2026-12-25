@@ -46,3 +46,7 @@ A private request bin on Catalyst: an Advanced I/O function `inspector` (receivi
 - In `curl.js`: single quotes for every value, `--data-raw` and not `--data`, Base64 for everything that is not plain ASCII. Run the shell tests after any change.
 - `describe` in `errors.js`. Logging a whole SDK error can log request headers with credentials.
 - Never commit `catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
